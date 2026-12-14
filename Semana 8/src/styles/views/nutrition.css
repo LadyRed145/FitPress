@@ -1,0 +1,42 @@
+.fp-nutrition {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr);
+  align-items: start;
+  gap: 1rem;
+  background: radial-gradient(ellipse at 0% 0%,#638b3133,transparent 60%),linear-gradient(135deg,#10282b,#0a151a);
+  border-color: #638b54;
+}
+
+.fp-nutrition-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #c7ff3a18;
+  color: var(--fp-volt);
+}
+
+.fp-nutrition-icon .fp-icon {
+  width: 26px;
+  height: 26px;
+}
+
+.fp-nutrition > div:last-child {
+  display: grid;
+  gap: .55rem;
+}
+
+.fp-nutrition h2 {
+  font-size: 1.2rem;
+}
+
+.fp-nutrition-note {
+  font-size: .78rem;
+}
+
+@media (max-width:420px) {
+  .fp-nutrition {
+    grid-template-columns: 1fr;
+  }
+}

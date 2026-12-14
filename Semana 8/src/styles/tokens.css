@@ -1,0 +1,21 @@
+:root {
+  color-scheme: dark;
+  --fp-bg: #080f13;
+  --fp-petrol: #10282b;
+  --fp-emerald: #17352e;
+  --fp-volt: #c7ff3a;
+  --fp-aqua: #36e6ce;
+  --fp-titanium: #c6d0da;
+  --fp-text: #f5f8fb;
+  --fp-muted: #aebfc1;
+  --fp-energy: #ff9e44;
+  --fp-border: #3d6864;
+  --fp-font: Inter, system-ui, sans-serif;
+  --fp-display: 'Barlow Condensed', 'Arial Narrow', system-ui, sans-serif;
+  --fp-radius: 18px;
+  --fp-space: clamp(1rem, 2.5vw, 2rem);
+  --fp-sidebar-width: 224px;
+  --fp-shadow: 0 18px 45px #0008, inset 0 1px 0 #e4ffff18;
+  --fp-fast: 180ms;
+  --fp-ease: cubic-bezier(.2,.7,.2,1);
+}

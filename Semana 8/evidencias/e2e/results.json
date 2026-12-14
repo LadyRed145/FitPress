@@ -1,0 +1,148 @@
+{
+  "browserName": "firefox",
+  "browserVersion": "162.0",
+  "totalTests": 13,
+  "totalPassed": 13,
+  "totalFailed": 0,
+  "totalPending": 0,
+  "totalSkipped": 0,
+  "totalDuration": 34269,
+  "runs": [
+    {
+      "spec": "cypress/e2e/functional/workouts.cy.js",
+      "stats": {
+        "duration": 10204,
+        "endedAt": "2026-12-14T00:41:15.039Z",
+        "failures": 0,
+        "passes": 10,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-14T00:41:04.835Z",
+        "suites": 2,
+        "tests": 10
+      },
+      "tests": [
+        {
+          "title": [
+            "FitPress · flujos reales REST / GraphQL",
+            "01 · combina búsqueda, categoría y nivel; recupera el estado vacío"
+          ],
+          "state": "passed",
+          "displayError": null
+        },
+        {
+          "title": [
+            "FitPress · flujos reales REST / GraphQL",
+            "02 · verifica GraphQL, ejercicios, pestañas, músculos y nutrición"
+          ],
+          "state": "passed",
+          "displayError": null
+        },
+        {
+          "title": [
+            "FitPress · flujos reales REST / GraphQL",
+            "11 · reutiliza detalle validado al volver desde el catálogo"
+          ],
+          "state": "passed",
+          "displayError": null
+        },
+        {
+          "title": [
+            "FitPress · flujos reales REST / GraphQL",
+            "03 · elige fecha, registra y comprueba sesión en el día correcto"
+          ],
+          "state": "passed",
+          "displayError": null
+        },
+        {
+          "title": [
+            "FitPress · flujos reales REST / GraphQL",
+            "04 · reprograma, completa, recarga, revierte y elimina"
+          ],
+          "state": "passed",
+          "displayError": null
+        },
+        {
+          "title": [
+            "FitPress · flujos reales REST / GraphQL",
+            "05 · un rechazo de escritura no pierde el plan y permite reintentar"
+          ],
+          "state": "passed",
+          "displayError": null
+        },
+        {
+          "title": [
+            "FitPress · flujos reales REST / GraphQL",
+            "06 · calcula 730 kcal, 75 minutos y dos sesiones sin inventar datos"
+          ],
+          "state": "passed",
+          "displayError": null
+        },
+        {
+          "title": [
+            "FitPress · flujos reales REST / GraphQL",
+            "07 · bloquea el registro duplicado incluso después de recargar"
+          ],
+          "state": "passed",
+          "displayError": null
+        },
+        {
+          "title": [
+            "FitPress · flujos reales REST / GraphQL",
+            "08 · navegación de teclado, foco y Escape en ambos desplegables"
+          ],
+          "state": "passed",
+          "displayError": null
+        },
+        {
+          "title": [
+            "FitPress · calendario entre períodos",
+            "10 · cruza semanas y meses sin perder la fecha seleccionada"
+          ],
+          "state": "passed",
+          "displayError": null
+        }
+      ]
+    },
+    {
+      "spec": "cypress/e2e/responsive/viewports.cy.js",
+      "stats": {
+        "duration": 24065,
+        "endedAt": "2026-12-14T00:41:41.880Z",
+        "failures": 0,
+        "passes": 3,
+        "pending": 0,
+        "skipped": 0,
+        "startedAt": "2026-12-14T00:41:17.815Z",
+        "suites": 1,
+        "tests": 3
+      },
+      "tests": [
+        {
+          "title": [
+            "FitPress · navegador real y responsive",
+            "09 · pc 1440x900: cinco vistas, controles y transiciones"
+          ],
+          "state": "passed",
+          "displayError": null
+        },
+        {
+          "title": [
+            "FitPress · navegador real y responsive",
+            "09 · tablet 820x1180: cinco vistas, controles y transiciones"
+          ],
+          "state": "passed",
+          "displayError": null
+        },
+        {
+          "title": [
+            "FitPress · navegador real y responsive",
+            "09 · movil 390x844: cinco vistas, controles y transiciones"
+          ],
+          "state": "passed",
+          "displayError": null
+        }
+      ]
+    }
+  ]
+}

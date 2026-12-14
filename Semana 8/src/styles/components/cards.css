@@ -1,0 +1,107 @@
+.fp-glass {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: .85rem;
+  padding: clamp(1rem,2vw,1.5rem);
+  border: 1px solid transparent;
+  border-radius: var(--fp-radius);
+  background: radial-gradient(ellipse at 12% 0%,#2c625746,transparent 65%) padding-box, linear-gradient(145deg,#16292e,#0a151a) padding-box, linear-gradient(135deg,#a2d4bcb0,#28413b 40%,#3b716b 80%,#36e6ce80) border-box;
+  box-shadow: var(--fp-shadow);
+  transition: transform var(--fp-fast) var(--fp-ease), box-shadow var(--fp-fast);
+  overflow: hidden;
+}
+
+.fp-glass::before {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(120deg,#ffffff0b,transparent 32%);
+  z-index: -1;
+}
+
+@media (hover:hover) {
+  .cards .fp-glass:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 40px #0008, 0 0 25px #36e6ce15;
+  }
+}
+
+.fp-card-label {
+  font-size: .83rem;
+  font-weight: 750;
+  color: var(--fp-text);
+}
+
+.fp-metric, .stat strong {
+  font-variant-numeric: tabular-nums;
+  color: var(--fp-volt);
+  font-size: clamp(2rem,4vw,3.5rem);
+  font-weight: 900;
+  letter-spacing: -.04em;
+  line-height: 1;
+}
+
+.stat strong {
+  font-size: 1.4rem;
+  margin-right: .25rem;
+}
+
+.fp-inline-metric {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.fp-stack-copy {
+  display: grid;
+  gap: .45rem;
+}
+
+.fp-ring {
+  width: 116px;
+  aspect-ratio: 1;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.fp-ring svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke-width: 8;
+}
+
+.fp-ring-track {
+  stroke: #2b4948;
+}
+
+.fp-ring-value {
+  stroke: var(--fp-volt);
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 4px #c7ff3a65);
+  transition: stroke-dasharray .65s var(--fp-ease);
+}
+
+.fp-ring strong {
+  font-size: 1.65rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.fp-error {
+  display: grid;
+  gap: .75rem;
+  padding: 1rem;
+  border: 1px solid var(--fp-energy);
+  border-radius: var(--fp-radius);
+}
+
+/* El hero combina fotografía y cintas en una sola superficie, sin paneles incrustados. */

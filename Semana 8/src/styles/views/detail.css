@@ -1,0 +1,40 @@
+.fp-meta,.fp-detail-facts,.fp-detail-facts span {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  flex-wrap: wrap;
+}
+
+.fp-detail-hero {
+  display: grid;
+  grid-template-columns: minmax(0,.85fr) minmax(0,1fr);
+  align-items: center;
+}
+
+.fp-detail-hero .fp-detail-media {
+  width: 100%;
+  max-width: 440px;
+  justify-self: center;
+}
+
+.fp-detail-facts {
+  gap: .6rem 1rem;
+  color: var(--fp-titanium);
+}
+
+.fp-detail-facts .fp-icon {
+  color: var(--fp-aqua);
+}
+
+.fp-date-field {
+  font-size: .85rem;
+  color: var(--fp-muted);
+}
+
+.fp-muscle-map {
+  width: min(100%,220px);
+  height: auto;
+  align-self: center;
+  color: var(--fp-muted);
+  background: radial-gradient(ellipse,#36e6ce18,transparent 70%);
+}

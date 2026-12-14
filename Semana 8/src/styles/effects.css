@@ -1,0 +1,173 @@
+.kinetic-waves {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  border-radius: inherit;
+}
+
+.kinetic-waves svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.workspace-waves {
+  height: min(740px,72vh);
+  opacity: .28;
+  mask-image: linear-gradient(#000 26%,transparent 100%);
+}
+
+.sidebar-waves {
+  opacity: .45;
+  inset: auto -100% -8% -70%;
+  height: 48%;
+}
+
+.fp-hero .kinetic-waves {
+  z-index: 1;
+  opacity: .86;
+  mask-image: linear-gradient(90deg,transparent 2%,#000 28%,#000 92%,transparent);
+}
+
+.wave-ribbon {
+  transform-box: view-box;
+  transform-origin: 56% 53%;
+}
+
+.wave-ribbon--0 {
+  animation: wave-sweep 4.6s ease-in-out infinite alternate;
+}
+
+.wave-ribbon--1 {
+  animation: wave-sweep-secondary 5.8s ease-in-out infinite alternate;
+}
+
+.wave-ribbon--2 {
+  animation: wave-sweep 6.2s ease-in-out -2s infinite alternate-reverse;
+}
+
+.wave-glint {
+  stroke-dasharray: 13 87;
+  animation: wave-current 3.2s linear infinite;
+}
+
+.wave-ribbon--1 .wave-glint {
+  animation-duration: 4.2s;
+  animation-delay: -1.4s;
+}
+
+.wave-ribbon--2 .wave-glint {
+  animation-duration: 3.8s;
+  animation-delay: -2s;
+}
+
+@keyframes wave-sweep {
+  from {
+    transform: translate(-48px,38px) rotate(-5deg) scale(1.03,.82);
+  }
+  to {
+    transform: translate(54px,-38px) rotate(5deg) scale(1.1,1.15);
+  }
+}
+
+@keyframes wave-sweep-secondary {
+  from {
+    transform: translate(45px,-35px) rotate(4deg) scale(1.05,1.12);
+  }
+  to {
+    transform: translate(-42px,30px) rotate(-4deg) scale(1.04,.86);
+  }
+}
+
+@keyframes wave-current {
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wave-ribbon,.wave-glint {
+    animation: none !important;
+  }
+}
+
+/* Kinetic Shift: barrido suave independiente de la altura del documento. */
+
+.fp-view-stage {
+  position: relative;
+  min-width: 0;
+  animation: fp-view-enter 260ms var(--fp-ease) both;
+}
+
+.fp-view-sweep {
+  position: fixed;
+  inset: 0 0 0 var(--fp-sidebar-width);
+  z-index: 6;
+  overflow: hidden;
+  pointer-events: none;
+  animation: fp-sweep-hide 280ms linear both;
+}
+
+.fp-view-sweep::before {
+  content: '';
+  position: absolute;
+  inset: -10% 0;
+  width: 100%;
+  background: linear-gradient(108deg,transparent 38%,#36e6ce0b 44%,#36e6ce22 48%,#c7ff3a30 50%,#c7ff3a12 52%,transparent 59%);
+  transform: translateX(-100%);
+  animation: fp-view-sweep 280ms ease-out both;
+}
+
+@keyframes fp-view-enter {
+  from {
+    opacity: .93;
+    transform: translateX(3px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fp-view-sweep {
+  0% {
+    transform: translateX(-100%);
+    opacity: .7;
+  }
+  35% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+@keyframes fp-sweep-hide {
+  0%,99% {
+    visibility: visible;
+  }
+  100% {
+    visibility: hidden;
+  }
+}
+
+@media(max-width:680px) {
+  .fp-view-sweep {
+    left: 0;
+  }
+  .fp-sidebar {
+    z-index: 7;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .fp-view-stage {
+    animation: none;
+  }
+  .fp-view-sweep {
+    display: none;
+  }
+}

@@ -1,0 +1,182 @@
+@media(max-width:980px) {
+  .fp-progress-metrics {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .fp-dashboard-bottom,.fp-progress-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width:680px) {
+  .fp-detail-hero {
+    grid-template-columns: 1fr;
+  }
+  .fp-plan-row,.fp-plan-row.is-no-image {
+    grid-template-columns: 1fr;
+  }
+  .fp-plan-row .fp-plan-card-media {
+    width: min(100%,150px);
+  }
+  .fp-plan-actions {
+    max-width: none;
+  }
+  .fp-week-days {
+    gap: .2rem;
+  }
+  .fp-day {
+    padding: .55rem .1rem;
+    font-size: .75rem;
+  }
+  .fp-day small {
+    font-size: .59rem;
+  }
+}
+
+@media(max-width:380px) {
+  .fp-progress-metrics {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Accesibilidad de datos y adaptación de controles al ancho disponible. */
+
+.fp-chart-data {
+  margin-top: .65rem;
+  font-size: .85rem;
+  color: var(--fp-muted);
+}
+
+.fp-chart-data summary {
+  min-height: 44px;
+  padding: .65rem 0;
+  color: var(--fp-text);
+}
+
+.fp-chart-data table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+}
+
+.fp-chart-data caption {
+  padding: .5rem;
+  text-align: left;
+}
+
+.fp-chart-data th,.fp-chart-data td {
+  border-bottom: 1px solid var(--fp-border);
+  padding: .5rem;
+}
+
+.fp-chart-data td {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.fp-completion {
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.fp-search {
+  min-height: 44px;
+}
+
+.fp-workout-card-copy,.fp-detail-copy,.fp-plan-card-copy,.fp-stack-copy {
+  min-width: 0;
+}
+
+.fp-calendar-controls {
+  flex-wrap: wrap;
+}
+
+.fp-plan-actions .fp-button {
+  max-width: 100%;
+}
+
+.fp-progress-metrics > *, .fp-detail-grid > *, .fp-dashboard-bottom > *, .fp-progress-grid > * {
+  min-width: 0;
+}
+
+.fp-chart svg {
+  height: auto;
+}
+
+@media(max-width:680px) {
+  .fp-dashboard .fp-hero {
+    min-height: 390px;
+  }
+  .fp-metric-grid--dashboard {
+    grid-template-columns: 1fr;
+  }
+  .fp-hero .kinetic-waves {
+    opacity: .65;
+  }
+  .fp-catalog-tools {
+    gap: .65rem;
+  }
+  .fp-search {
+    flex-basis: 100%;
+  }
+  .fp-chip-row {
+    gap: .4rem;
+  }
+  .fp-chip {
+    font-size: .88rem;
+    padding: .5rem .8rem;
+  }
+  .fp-calendar {
+    padding: .8rem;
+  }
+  .fp-week-days {
+    grid-template-columns: repeat(7,minmax(44px,1fr));
+    gap: .25rem;
+  }
+  .fp-day strong {
+    font-size: 1.1rem;
+  }
+  .fp-plan-row:not(.is-no-image) {
+    grid-template-columns: minmax(70px,105px) minmax(0,1fr);
+  }
+  .fp-plan-row .fp-plan-card-media {
+    width: 100%;
+    align-self: start;
+  }
+  .fp-plan-actions {
+    grid-column: 1/-1;
+    justify-content: flex-start;
+  }
+  .fp-distribution-row {
+    grid-template-columns: minmax(78px,1fr) minmax(0,1.2fr) 40px;
+    gap: .35rem;
+  }
+  .fp-detail-hero .fp-detail-media {
+    max-width: 320px;
+  }
+  .fp-list li {
+    flex-wrap: wrap;
+  }
+  .fp-heading-row {
+    gap: .65rem;
+  }
+  .fp-chart text {
+    font-size: 19px;
+  }
+}
+
+@media(max-width:420px) {
+  .fp-week-days {
+    grid-template-columns: repeat(4,minmax(0,1fr));
+  }
+  .fp-plan-row,.fp-plan-row:not(.is-no-image) {
+    grid-template-columns: 1fr;
+  }
+  .fp-plan-row .fp-plan-card-media {
+    width: min(100%,160px);
+  }
+  .fp-heading-row > .fp-button {
+    width: 100%;
+  }
+}
+
+/* Selectores de fecha integrados: crecen dentro de la tarjeta, nunca sobre ella. */

@@ -1,0 +1,235 @@
+{
+  "generatedAt": "2026-12-14T00:41:42.977Z",
+  "browser": "firefox",
+  "passed": true,
+  "code": 0,
+  "failure": null,
+  "interrupted": false,
+  "expectedTests": 13,
+  "expectedScreens": 15,
+  "missingScreens": [],
+  "invalidScreens": [],
+  "screenDimensions": [
+    {
+      "name": "pc/01-inicio.png",
+      "expected": [
+        1440,
+        900
+      ],
+      "actual": [
+        1440,
+        900
+      ],
+      "sha256": "b8c0c5cf436104e114de7b626b9e761fc17cbebf6918ba894570916f609976aa",
+      "pixelHash": "4350546be0057cb3d9137953640051b3d26d8123a86340c3cc709ce90a08fb6b"
+    },
+    {
+      "name": "pc/02-catalogo.png",
+      "expected": [
+        1440,
+        900
+      ],
+      "actual": [
+        1440,
+        900
+      ],
+      "sha256": "16d8e4ba25de8c15bfca10cb0717ac7fe9bd31703c05077d8ceca6cd4c3d5360",
+      "pixelHash": "a4345f0ea906b1b5fe9757c9080ed75d0df6f6930a055504729d2eb548be0928"
+    },
+    {
+      "name": "pc/03-detalle.png",
+      "expected": [
+        1440,
+        900
+      ],
+      "actual": [
+        1440,
+        900
+      ],
+      "sha256": "3f9447c215226d43645951137ac727247ae94a73715282a46e96beb37b19b7fb",
+      "pixelHash": "a1b7cdc1a2875d6dbb774a6cee61205396e7ca49aba15c9e248baa3747cb2cb2"
+    },
+    {
+      "name": "pc/04-plan.png",
+      "expected": [
+        1440,
+        900
+      ],
+      "actual": [
+        1440,
+        900
+      ],
+      "sha256": "b69dc78c0a14c56d2fa22eb5646aa6363d44c3dd75159c3830a2d00d1893c516",
+      "pixelHash": "265eb9740add96ede122b1b826a9e24e7b191f644d6f63b7dfe8cc1a07626e33"
+    },
+    {
+      "name": "pc/05-progreso.png",
+      "expected": [
+        1440,
+        900
+      ],
+      "actual": [
+        1440,
+        900
+      ],
+      "sha256": "85509d179ec65caeb43b39c30d14705cdf507446ad6a177f379dbbb846d0a50b",
+      "pixelHash": "e7fd1fa03be1bf1e2a161ac39f1f8084fc285018f8751eb71f5f5e0cfb69b023"
+    },
+    {
+      "name": "tablet/01-inicio.png",
+      "expected": [
+        820,
+        1180
+      ],
+      "actual": [
+        820,
+        1180
+      ],
+      "sha256": "f01d6e36eed3d07f91198e00f7dd14d1203665847754a49e64045a49ebeb19dc",
+      "pixelHash": "fadb9bea538ec2d216ff3d2bfbfb30e9fd12265f96422d9c9958df01a2a6d575"
+    },
+    {
+      "name": "tablet/02-catalogo.png",
+      "expected": [
+        820,
+        1180
+      ],
+      "actual": [
+        820,
+        1180
+      ],
+      "sha256": "1d87b07c8b2f07f1492ee61a77992278010451e53e60f4a47608a686dfc67995",
+      "pixelHash": "20a9efe2f57df785a36e2fa027cb1a7c31013da526127b2403e5f1fb226f5124"
+    },
+    {
+      "name": "tablet/03-detalle.png",
+      "expected": [
+        820,
+        1180
+      ],
+      "actual": [
+        820,
+        1180
+      ],
+      "sha256": "d58e7001eb76e8b88d2915f6479c8a511f8d60b4322a8fded132b002019e345b",
+      "pixelHash": "c342633e54364984655b22c4d95a3e323e56b331486a7d2568d5c6ee30e41785"
+    },
+    {
+      "name": "tablet/04-plan.png",
+      "expected": [
+        820,
+        1180
+      ],
+      "actual": [
+        820,
+        1180
+      ],
+      "sha256": "c805478478d23c37b54e75920bd7760261f0641d9eb2fa4dd94d8d21faa61487",
+      "pixelHash": "7c47501750ae63122f2e423b88154d5db5e058c2cc51ea625c24848083861815"
+    },
+    {
+      "name": "tablet/05-progreso.png",
+      "expected": [
+        820,
+        1180
+      ],
+      "actual": [
+        820,
+        1180
+      ],
+      "sha256": "c6e3eb683654fcdace6d7b6792f5f06bb2c6d16adaedd9830e804ac289115fe2",
+      "pixelHash": "4dbec2e91c00f6988f11b1366e97b74e4a7946bcfc4f12d402a30859c0ec7e05"
+    },
+    {
+      "name": "movil/01-inicio.png",
+      "expected": [
+        390,
+        844
+      ],
+      "actual": [
+        390,
+        844
+      ],
+      "sha256": "b97c37709f93212155c235d1c3c50aa4f3061265ba647092197fd61c5bc4b781",
+      "pixelHash": "91b4dc5713ebb1c62ac507e3da0029cad2dab906e48a84dcbc0fc270d080704e"
+    },
+    {
+      "name": "movil/02-catalogo.png",
+      "expected": [
+        390,
+        844
+      ],
+      "actual": [
+        390,
+        844
+      ],
+      "sha256": "4364c7788befdf123dc7a4d60ee8fb1167ef879c855774466d5f2a809cfc691c",
+      "pixelHash": "7cc5c7793415519ece0573f14fb25fe451067afcb327ef4ee67f32143ce0ec68"
+    },
+    {
+      "name": "movil/03-detalle.png",
+      "expected": [
+        390,
+        844
+      ],
+      "actual": [
+        390,
+        844
+      ],
+      "sha256": "bca755c469c444010bfa3e717e0e3bdb98e709d0c3c175db586345fa3ae0aa7e",
+      "pixelHash": "295e3fe92db8d069fa87454750d7dbda9ba81e1d764e1f20e5d941d0d5b6e419"
+    },
+    {
+      "name": "movil/04-plan.png",
+      "expected": [
+        390,
+        844
+      ],
+      "actual": [
+        390,
+        844
+      ],
+      "sha256": "a451ab3d61313ebabaa1a4ca2a19912bec47384fa67f795a247a258d9fecab38",
+      "pixelHash": "1ae837c298c8e5155efc16b6995dc5af50a19bed6105fa8280ecd5c5398f84e2"
+    },
+    {
+      "name": "movil/05-progreso.png",
+      "expected": [
+        390,
+        844
+      ],
+      "actual": [
+        390,
+        844
+      ],
+      "sha256": "fbfe8d3185fe9118c2e131aa47ec8863d5218c8b25b31a9d0bac39fc7a8a178a",
+      "pixelHash": "f5184e43a059b7f950dff4bd3dad7728b740db5857d2003767ba40818509dce3"
+    }
+  ],
+  "unexpectedScreens": [],
+  "screenshots": [
+    "movil/01-inicio.png",
+    "movil/02-catalogo.png",
+    "movil/03-detalle.png",
+    "movil/04-plan.png",
+    "movil/05-progreso.png",
+    "pc/01-inicio.png",
+    "pc/02-catalogo.png",
+    "pc/03-detalle.png",
+    "pc/04-plan.png",
+    "pc/05-progreso.png",
+    "tablet/01-inicio.png",
+    "tablet/02-catalogo.png",
+    "tablet/03-detalle.png",
+    "tablet/04-plan.png",
+    "tablet/05-progreso.png"
+  ],
+  "result": {
+    "totalTests": 13,
+    "totalPassed": 13,
+    "totalFailed": 0,
+    "totalPending": 0,
+    "totalSkipped": 0
+  },
+  "durationMs": 45111
+}

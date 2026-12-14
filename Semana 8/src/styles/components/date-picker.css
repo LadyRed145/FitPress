@@ -1,0 +1,137 @@
+.fp-date-picker {
+  display: grid;
+  gap: .4rem;
+  width: min(100%, 22rem);
+  min-width: 0;
+}
+
+.fp-date-trigger {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  padding: .55rem .7rem;
+  text-align: left;
+  background: var(--fp-petrol);
+  color: var(--fp-text);
+  border: 1px solid var(--fp-border);
+  border-radius: 10px;
+}
+
+.fp-date-trigger > span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.fp-date-trigger .fp-icon {
+  color: var(--fp-aqua);
+}
+
+.fp-date-trigger[aria-expanded='true'] {
+  border-color: var(--fp-aqua);
+}
+
+.fp-date-panel {
+  display: grid;
+  gap: .55rem;
+  width: 100%;
+  min-width: 0;
+  padding: .55rem;
+  background: #0b1d21;
+  border: 1px solid var(--fp-border);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px #0004;
+}
+
+.fp-date-month {
+  display: grid;
+  grid-template-columns: 44px minmax(0,1fr) 44px;
+  gap: .25rem;
+  align-items: center;
+  text-align: center;
+}
+
+.fp-date-month strong {
+  text-transform: capitalize;
+  color: var(--fp-text);
+  overflow-wrap: anywhere;
+}
+
+.fp-date-grid {
+  display: grid;
+  grid-template-columns: repeat(7,minmax(0,1fr));
+  gap: 3px;
+}
+
+.fp-date-weekday {
+  text-align: center;
+  font-size: .72rem;
+  padding: .2rem 0;
+}
+
+.fp-date-day {
+  min-width: 0;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: #142d30;
+  color: var(--fp-text);
+  font-size: .83rem;
+  font-weight: 700;
+}
+
+.fp-date-day:hover {
+  border-color: var(--fp-aqua);
+}
+
+.fp-date-day[aria-current='date'] {
+  border-color: var(--fp-aqua);
+}
+
+.fp-date-day.is-selected {
+  background: var(--fp-volt);
+  color: var(--fp-bg);
+}
+
+.fp-date-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  justify-content: space-between;
+}
+
+.fp-date-footer .fp-chip {
+  min-height: 44px;
+  font-size: .78rem;
+  padding: .4rem .65rem;
+}
+
+.fp-plan-row:has(.fp-date-panel) {
+  align-items: start;
+  grid-template-columns: auto minmax(0,1fr);
+}
+
+.fp-plan-row.is-no-image:has(.fp-date-panel) {
+  grid-template-columns: minmax(0,1fr);
+}
+
+.fp-plan-row:has(.fp-date-panel) .fp-plan-actions {
+  grid-column: 1/-1;
+  max-width: none;
+  justify-content: flex-start;
+}
+
+@media (max-width:680px) {
+  .fp-plan-row:has(.fp-date-panel), .fp-plan-row.is-no-image:has(.fp-date-panel) {
+    grid-template-columns: minmax(0,1fr);
+  }
+  .fp-plan-row:has(.fp-date-panel) .fp-plan-card-media {
+    width: min(100%,150px);
+  }
+}
+
+/* Aporte nutricional contextual: no altera el flujo de registro. */

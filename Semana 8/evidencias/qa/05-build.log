@@ -1,0 +1,11 @@
+npm notice run fitpress@1.0.0 build
+npm notice run vite build
+[36mvite v7.3.7 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32m✓[39m 60 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                 [39m[1m[2m  0.46 kB[22m[1m[22m[2m │ gzip:  0.31 kB[22m
+[2mdist/[22m[2massets/[22m[35mindex-CrGfT0th.css  [39m[1m[2m 29.37 kB[22m[1m[22m[2m │ gzip:  6.90 kB[22m
+[2mdist/[22m[2massets/[22m[36mindex-QPkmnzTF.js   [39m[1m[2m261.33 kB[22m[1m[22m[2m │ gzip: 82.63 kB[22m
+[32m✓ built in 894ms[39m

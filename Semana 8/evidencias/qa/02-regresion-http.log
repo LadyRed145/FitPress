@@ -1,0 +1,42 @@
+✔ PNG: CRC de referencia y contenido decodificado (2.93256ms)
+✔ PNG: rechaza recorte, CRC alterado y archivo truncado (0.714119ms)
+✔ evidencias: detecta faltantes, duplicados de píxeles y capturas adicionales (49.690058ms)
+✔ REST catálogo: 12 ids únicos, 3 por categoría y valores de referencia (76.474901ms)
+✔ GraphQL HTTP: Fuerza Total (5.716391ms)
+✔ GraphQL HTTP: HIIT Express (2.745165ms)
+✔ GraphQL HTTP: Yoga Flow (2.677861ms)
+✔ GraphQL HTTP: Cycling Pro (2.010704ms)
+✔ GraphQL HTTP: Pierna Power (1.80359ms)
+✔ GraphQL HTTP: Upper Strength (1.744297ms)
+✔ GraphQL HTTP: Running Boost (2.010147ms)
+✔ GraphQL HTTP: Cardio Endurance (2.242246ms)
+✔ GraphQL HTTP: Mobility Flow (2.412957ms)
+✔ GraphQL HTTP: Deep Stretch (2.007644ms)
+✔ GraphQL HTTP: Full Body Burn (1.566792ms)
+✔ GraphQL HTTP: Tabata X (1.22337ms)
+✔ GraphQL rechaza operación desconocida y registro inexistente (2.756995ms)
+✔ HTTP valida identificadores, fechas, tamaños y métodos (8.192471ms)
+✔ el cliente no inventa datos ante HTTP 503 ni JSON corrupto ni desconexión (9.890253ms)
+✔ REST rechaza catálogo inválido null (1.393237ms)
+✔ REST rechaza catálogo inválido {} (0.959482ms)
+✔ REST rechaza catálogo inválido [null] (1.072263ms)
+✔ REST rechaza catálogo inválido [{"id":"strength-total","title":"Fuerza Total","duration":0,"category" (0.866853ms)
+✔ REST rechaza catálogo inválido [{"id":"strength-total","title":"Fuerza Total","duration":45,"category (0.869862ms)
+✔ GraphQL rechaza error con datos (1.448395ms)
+✔ GraphQL rechaza ID cruzado (1.483377ms)
+✔ GraphQL rechaza nutrición vacía (1.158119ms)
+✔ GraphQL rechaza ejercicios malformados (1.23248ms)
+✔ escrituras HTTP: confirmación canónica, fechas, reversión y borrado (5.269262ms)
+✔ confirmaciones HTTP falsificadas no son aceptadas por los servicios (2.855716ms)
+✔ persistencia: datos corruptos, cuota agotada, duplicados y reversión (1.94579ms)
+✔ métricas verifican cantidades independientes del catálogo (0.549614ms)
+✔ fechas civiles respetan año bisiesto, fin de año y lunes inicial (0.160465ms)
+✔ timeout real: socket sin respuesta se cancela a los diez segundos (10006.080223ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10257.197451

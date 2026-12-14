@@ -1,0 +1,70 @@
+npm notice run fitpress@1.0.0 test:coverage
+npm notice run jest --runInBand --coverage --json --outputFile=evidencias/qa/jest-results.json
+PASS tests/unit/query-cache.test.js
+PASS tests/components/dashboard.test.jsx
+PASS tests/flows/app.test.jsx
+PASS tests/flows/flows.test.jsx
+PASS tests/components/date-picker.test.jsx
+PASS tests/integration/hooks.test.jsx
+PASS tests/integration/api.test.js
+PASS tests/unit/domain.test.js
+PASS tests/components/progress-ring.test.jsx
+---------------------------|---------|----------|---------|---------|-------------------
+File                       | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+---------------------------|---------|----------|---------|---------|-------------------
+All files                  |   98.53 |    98.25 |   97.93 |    98.7 |                   
+ shared                    |     100 |      100 |     100 |     100 |                   
+  dates.js                 |     100 |      100 |     100 |     100 |                   
+  plan-contract.js         |     100 |      100 |     100 |     100 |                   
+  validation.js            |     100 |      100 |     100 |     100 |                   
+  workouts.js              |     100 |      100 |     100 |     100 |                   
+ src                       |    92.3 |    95.83 |     100 |   95.65 |                   
+  App.jsx                  |      96 |    95.83 |     100 |     100 | 36                
+  main.jsx                 |       0 |      100 |     100 |       0 | 4                 
+ src/components/charts     |     100 |      100 |     100 |     100 |                   
+  MuscleMap.jsx            |     100 |      100 |     100 |     100 |                   
+  PerformanceChart.jsx     |     100 |      100 |     100 |     100 |                   
+ src/components/effects    |     100 |      100 |     100 |     100 |                   
+  KineticWaves.jsx         |     100 |      100 |     100 |     100 |                   
+ src/components/layout     |     100 |      100 |     100 |     100 |                   
+  AppShell.jsx             |     100 |      100 |     100 |     100 |                   
+ src/components/ui         |   98.24 |    96.72 |     100 |     100 |                   
+  Button.jsx               |     100 |      100 |     100 |     100 |                   
+  DatePicker.jsx           |   96.96 |    94.44 |     100 |     100 | 15,59             
+  GlassCard.jsx            |     100 |      100 |     100 |     100 |                   
+  Icon.jsx                 |     100 |      100 |     100 |     100 |                   
+  LevelFilter.jsx          |     100 |      100 |     100 |     100 |                   
+  ProgressRing.jsx         |     100 |      100 |     100 |     100 |                   
+  Resource.jsx             |     100 |      100 |     100 |     100 |                   
+ src/features/dashboard    |     100 |      100 |     100 |     100 |                   
+  Dashboard.jsx            |     100 |      100 |     100 |     100 |                   
+ src/features/planner      |    86.2 |    97.22 |   77.77 |      84 |                   
+  Plan.jsx                 |    87.5 |      100 |   76.92 |      85 | 39-50,95          
+  ScheduledWorkout.jsx     |      80 |    93.75 |      80 |      80 | 39                
+ src/features/progress     |     100 |      100 |     100 |     100 |                   
+  CategoryDistribution.jsx |     100 |      100 |     100 |     100 |                   
+  Progress.jsx             |     100 |      100 |     100 |     100 |                   
+  ProgressMetrics.jsx      |     100 |      100 |     100 |     100 |                   
+ src/features/workouts     |     100 |    96.66 |     100 |     100 |                   
+  MuscleTags.jsx           |     100 |      100 |     100 |     100 |                   
+  WorkoutCard.jsx          |     100 |      100 |     100 |     100 |                   
+  WorkoutCatalog.jsx       |     100 |      100 |     100 |     100 |                   
+  WorkoutDetail.jsx        |     100 |    95.23 |     100 |     100 | 28                
+ src/hooks                 |     100 |    95.12 |     100 |     100 |                   
+  useDisclosure.js         |     100 |    85.71 |     100 |     100 | 13                
+  usePlan.js               |     100 |    94.73 |     100 |     100 | 28                
+  useResourceState.js      |     100 |      100 |     100 |     100 |                   
+ src/lib                   |     100 |    99.08 |     100 |     100 |                   
+  api.js                   |     100 |      100 |     100 |     100 |                   
+  metrics.js               |     100 |     97.5 |     100 |     100 | 75                
+  plan.js                  |     100 |      100 |     100 |     100 |                   
+  queryCache.js            |     100 |      100 |     100 |     100 |                   
+  storage.js               |     100 |      100 |     100 |     100 |                   
+---------------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 9 passed, 9 total
+Tests:       144 passed, 144 total
+Snapshots:   0 total
+Time:        5.779 s
+Ran all test suites.
+Test results written to: evidencias/qa/jest-results.json

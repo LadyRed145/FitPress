@@ -1,0 +1,125 @@
+.fp-calendar-controls {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+}
+
+.fp-icon-button {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--fp-border);
+  border-radius: 12px;
+  background: var(--fp-petrol);
+  color: var(--fp-text);
+}
+
+.fp-week-days {
+  display: grid;
+  grid-template-columns: repeat(7,minmax(0,1fr));
+  gap: .55rem;
+}
+
+.fp-day {
+  display: grid;
+  gap: .3rem;
+  place-items: center;
+  min-height: 44px;
+  padding: .75rem .15rem;
+  border: 1px solid var(--fp-border);
+  border-radius: 12px;
+  background: #10282bb0;
+  color: var(--fp-text);
+  min-width: 0;
+}
+
+.fp-day strong {
+  font-size: 1.35rem;
+}
+
+.fp-day small {
+  font-size: .7rem;
+}
+
+.fp-day.is-active {
+  background: linear-gradient(135deg,var(--fp-volt),#a7dc32);
+  color: #101b08;
+  box-shadow: 0 0 17px #c7ff3a33;
+}
+
+.fp-mini-track {
+  height: 8px;
+  border-radius: 999px;
+  background: #28413f;
+  overflow: hidden;
+}
+
+.fp-mini-track span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg,var(--fp-aqua),var(--fp-volt));
+  border-radius: inherit;
+  transition: width .5s var(--fp-ease);
+}
+
+.fp-plan-list {
+  display: grid;
+  gap: .7rem;
+}
+
+.fp-plan-row {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  align-items: center;
+  gap: .75rem;
+  padding: .7rem;
+}
+
+.fp-plan-row.is-no-image {
+  grid-template-columns: minmax(0,1fr) auto;
+}
+
+.fp-plan-row .fp-plan-card-media {
+  width: 110px;
+  border-radius: 10px;
+}
+
+.fp-plan-row .fp-plan-card-copy {
+  padding: .4rem;
+}
+
+.fp-plan-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: .5rem;
+  flex-wrap: wrap;
+  max-width: 220px;
+}
+
+.fp-plan-actions .fp-button {
+  font-size: .82rem;
+}
+
+.fp-plan-row.is-completed {
+  border-color: #a3d742;
+  animation: fp-completion .8s ease-out;
+}
+
+.fp-overdue {
+  color: var(--fp-energy);
+  font-size: .8rem;
+}
+
+.fp-empty {
+  align-items: center;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.fp-empty > .fp-icon {
+  width: 2.8rem;
+  height: 2.8rem;
+  color: var(--fp-aqua);
+}

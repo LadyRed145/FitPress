@@ -1,0 +1,29 @@
+OK 12 entrenamientos y 3 por categoría
+OK Detalle GraphQL y fotografía: Fuerza Total
+OK Detalle GraphQL y fotografía: HIIT Express
+OK Detalle GraphQL y fotografía: Yoga Flow
+OK Detalle GraphQL y fotografía: Cycling Pro
+OK Detalle GraphQL y fotografía: Pierna Power
+OK Detalle GraphQL y fotografía: Upper Strength
+OK Detalle GraphQL y fotografía: Running Boost
+OK Detalle GraphQL y fotografía: Cardio Endurance
+OK Detalle GraphQL y fotografía: Mobility Flow
+OK Detalle GraphQL y fotografía: Deep Stretch
+OK Detalle GraphQL y fotografía: Full Body Burn
+OK Detalle GraphQL y fotografía: Tabata X
+OK GraphQL: ID inexistente
+OK POST: registro canónico
+OK POST: identificador inexistente
+OK POST: cuerpo inválido
+OK PATCH: completar y revertir
+OK PATCH: rechaza estado inválido
+OK DELETE: confirmación y registro previo
+OK Solicitud JSON incorrecta
+OK Persistencia, duplicados, reversión y borrado
+OK POST con fecha y rechazo de fecha inválida
+OK PATCH: reprogramación confirmada y fecha inválida
+OK Calendario semanal y transición de año
+OK Métricas reales, período, racha y registros sin fecha
+OK 12 consejos nutricionales específicos
+
+27 comprobaciones aprobadas.

@@ -1,0 +1,154 @@
+{
+  "durationMs": 56304,
+  "generatedAt": "2026-12-14T00:41:43.638Z",
+  "node": "v26.15.0",
+  "platform": "linux",
+  "timezone": "America/Santiago",
+  "passed": true,
+  "results": [
+    {
+      "name": "01-integraciones",
+      "command": [
+        "/usr/bin/node",
+        "tests/http/integrations.mjs"
+      ],
+      "code": 0,
+      "signal": null,
+      "passed": true,
+      "durationMs": 188
+    },
+    {
+      "name": "02-regresion-http",
+      "command": [
+        "/usr/bin/node",
+        "--test",
+        "--test-reporter=spec",
+        "tests/http/regression.test.mjs",
+        "tests/http/evidence.test.mjs"
+      ],
+      "code": 0,
+      "signal": null,
+      "passed": true,
+      "durationMs": 10302
+    },
+    {
+      "name": "03-eslint",
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "code": 0,
+      "signal": null,
+      "passed": true,
+      "durationMs": 1008
+    },
+    {
+      "name": "04-jest-cobertura",
+      "command": [
+        "npm",
+        "run",
+        "test:coverage",
+        "--",
+        "--json",
+        "--outputFile=evidencias/qa/jest-results.json"
+      ],
+      "code": 0,
+      "signal": null,
+      "passed": true,
+      "durationMs": 6143
+    },
+    {
+      "name": "05-build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "code": 0,
+      "signal": null,
+      "passed": true,
+      "durationMs": 1157
+    },
+    {
+      "name": "06-cypress",
+      "command": [
+        "/usr/bin/node",
+        "scripts/check-e2e.mjs"
+      ],
+      "code": 0,
+      "signal": null,
+      "passed": true,
+      "durationMs": 45162
+    },
+    {
+      "name": "07-audit",
+      "command": [
+        "npm",
+        "audit",
+        "--audit-level=low",
+        "--json",
+        "--fetch-retries=0",
+        "--fetch-timeout=15000"
+      ],
+      "code": 0,
+      "signal": null,
+      "passed": true,
+      "durationMs": 639
+    }
+  ],
+  "jest": {
+    "total": 144,
+    "passed": 144,
+    "failed": 0,
+    "pending": 0,
+    "suites": 9,
+    "failedSuites": 0,
+    "todo": 0
+  },
+  "coverage": {
+    "lines": {
+      "total": 387,
+      "covered": 382,
+      "skipped": 0,
+      "pct": 98.7
+    },
+    "statements": {
+      "total": 477,
+      "covered": 470,
+      "skipped": 0,
+      "pct": 98.53
+    },
+    "functions": {
+      "total": 194,
+      "covered": 190,
+      "skipped": 0,
+      "pct": 97.93
+    },
+    "branches": {
+      "total": 459,
+      "covered": 451,
+      "skipped": 0,
+      "pct": 98.25
+    },
+    "branchesTrue": {
+      "total": 0,
+      "covered": 0,
+      "skipped": 0,
+      "pct": 100
+    }
+  },
+  "e2e": {
+    "passed": true,
+    "expectedTests": 13,
+    "expectedScreens": 15,
+    "result": {
+      "totalTests": 13,
+      "totalPassed": 13,
+      "totalFailed": 0,
+      "totalPending": 0,
+      "totalSkipped": 0
+    },
+    "validScreens": 15
+  }
+}

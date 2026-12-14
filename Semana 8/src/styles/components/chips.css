@@ -1,0 +1,26 @@
+.fp-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+
+.fp-chip {
+  min-height: 44px;
+  border-radius: 999px;
+  padding: .55rem 1rem;
+  border: 1px solid #5f7f7952;
+  background: rgba(16,40,43,.75);
+  color: var(--fp-text);
+  font-weight: 700;
+  transition: background var(--fp-fast), transform var(--fp-fast), box-shadow var(--fp-fast);
+}
+
+.fp-chip:hover {
+  transform: translateY(-1px);
+}
+
+.fp-chip.is-active {
+  background: linear-gradient(110deg, var(--fp-volt), #9fdc31);
+  color: #12200c;
+  box-shadow: 0 0 18px #c7ff3a35;
+}

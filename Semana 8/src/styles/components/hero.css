@@ -1,0 +1,62 @@
+.fp-hero {
+  min-height: clamp(320px, 31vw, 440px);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: clamp(1.5rem,3.5vw,3rem);
+  border: 1px solid #578d8366;
+  border-radius: 25px;
+  background: radial-gradient(ellipse at 78% 24%,#17695b65,transparent 56%),linear-gradient(110deg,#09141a,#09191d);
+  box-shadow: var(--fp-shadow);
+}
+
+.fp-hero-copy {
+  position: relative;
+  z-index: 2;
+  width: 64%;
+  display: grid;
+  gap: .9rem;
+}
+
+.fp-hero h1 {
+  text-transform: uppercase;
+  font-family: var(--fp-display);
+  font-size: clamp(1.9rem,3.35vw,3.7rem);
+  font-weight: 950;
+  font-style: italic;
+  line-height: .99;
+  letter-spacing: -.045em;
+}
+
+.fp-hero h1 span {
+  display: block;
+}
+
+.fp-hero h1 em {
+  color: var(--fp-volt);
+}
+
+.fp-hero-media {
+  position: absolute;
+  z-index: 0;
+  inset: 0 0 0 auto;
+  width: 62%;
+  pointer-events: none;
+  mask-image: linear-gradient(90deg,transparent,#000 37%,#000 100%);
+}
+
+.fp-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 65% 0%;
+}
+
+.fp-hero-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg,#09191dbb,transparent 32%),linear-gradient(90deg,#09191d70,transparent 60%);
+}

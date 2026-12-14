@@ -1,0 +1,91 @@
+/* Composiciones del cockpit. Se conservan las fotografías completas y las ondas aprobadas. */
+
+.fp-dashboard {
+  display: grid;
+  gap: 1rem;
+}
+
+.fp-dashboard .fp-metric-grid {
+  margin-top: 0;
+}
+
+.fp-dashboard .fp-hero {
+  min-height: clamp(310px,27vw,390px);
+}
+
+.fp-hero .kinetic-waves {
+  mask-image: linear-gradient(90deg,transparent 0%,#000 32%,#000 56%,transparent 79%);
+}
+
+.fp-card-label {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.fp-card-label .fp-icon {
+  color: var(--fp-aqua);
+}
+
+.fp-dashboard-bottom,.fp-progress-grid {
+  display: grid;
+  grid-template-columns: minmax(0,1.7fr) minmax(0,1fr);
+  gap: 1rem;
+}
+
+.fp-streak-card .fp-metric {
+  color: var(--fp-energy);
+}
+
+.fp-watermark {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  width: 4rem;
+  height: 4rem;
+  color: #d9cb60;
+  opacity: .17;
+  pointer-events: none;
+}
+
+.fp-next-workout {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.fp-next-workout img {
+  width: 76px;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.fp-next-workout > div {
+  flex: 1;
+  min-width: 130px;
+}
+
+.fp-motivation {
+  background: radial-gradient(ellipse at 100% 100%,#426c2455,transparent 65%),linear-gradient(135deg,#10282b,#0a151a);
+  border-color: #427d63;
+}
+
+.fp-motivation h2 {
+  font-style: italic;
+}
+
+.fp-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.fp-heading-row h2 {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}

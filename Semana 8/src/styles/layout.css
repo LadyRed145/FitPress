@@ -1,0 +1,242 @@
+.fp-shell {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: var(--fp-sidebar-width) minmax(0,1fr);
+  background: radial-gradient(ellipse at 85% 0%, #174e453f, transparent 55%), var(--fp-bg);
+}
+
+.fp-sidebar {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1rem 1.25rem;
+  isolation: isolate;
+  overflow-x: hidden;
+  overflow-y: auto;
+  border-right: 1px solid #46716a75;
+  background: linear-gradient(160deg,#152e30a0,#080f13 35%,#081a1b 80%,#59761540);
+}
+
+.fp-brand {
+  background: none;
+  border: 0;
+  color: var(--fp-text);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .35rem;
+  text-align: left;
+  margin: 0 0 2.7rem .9rem;
+  padding: .4rem;
+  width: fit-content;
+}
+
+.fp-brand img {
+  filter: drop-shadow(0 0 10px #c7ff3a44);
+}
+
+.fp-brand > span {
+  font-size: 1.8rem;
+  font-style: italic;
+  font-weight: 900;
+  letter-spacing: -.075em;
+  line-height: 1;
+}
+
+.fp-brand > span > span {
+  color: var(--fp-volt);
+}
+
+.fp-nav {
+  display: grid;
+  gap: .45rem;
+}
+
+.fp-nav-item {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  text-align: left;
+  min-height: 46px;
+  padding: .7rem .85rem;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--fp-titanium);
+  font-size: .92rem;
+  font-weight: 650;
+  transition: background var(--fp-fast), color var(--fp-fast);
+}
+
+.fp-nav-item:hover {
+  background: #36e6ce13;
+  color: var(--fp-text);
+}
+
+.fp-nav-item.is-active {
+  color: #101a08;
+  background: linear-gradient(105deg,var(--fp-volt) 15%,#a7db33 75%,#8cbd27);
+  border-color: #d8ff7880;
+  box-shadow: 0 0 22px #b8fa3630, inset 0 1px 1px #fff6;
+}
+
+.fp-sidebar-note {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  padding: .75rem;
+  color: var(--fp-muted);
+  font-size: .8rem;
+}
+
+.fp-sidebar-note .fp-icon {
+  color: var(--fp-aqua);
+  font-size: 1.5rem;
+}
+
+.fp-workspace {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.fp-main {
+  width: 100%;
+  max-width: 1540px;
+  padding: var(--fp-space);
+  margin: 0 auto;
+  flex: 1;
+  min-width: 0;
+}
+
+.fp-footer {
+  padding: 1rem var(--fp-space);
+  font-size: .75rem;
+  color: var(--fp-muted);
+  border-top: 1px solid #3d68643b;
+}
+
+.fp-section {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.fp-section > .fp-button {
+  justify-self: start;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,245px),1fr));
+  gap: 1rem;
+}
+
+.fp-metric-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 1199px) {
+  :root {
+    --fp-sidebar-width: 88px;
+  }
+  .fp-sidebar {
+    padding: 1.1rem .5rem;
+  }
+  .fp-brand {
+    margin: 0 auto 2rem;
+    align-items: center;
+  }
+  .fp-brand > span {
+    font-size: .8rem;
+  }
+  .fp-nav-item {
+    flex-direction: column;
+    gap: .3rem;
+    text-align: center;
+    padding: .6rem .2rem;
+    font-size: .71rem;
+  }
+  .fp-sidebar-note {
+    display: none;
+  }
+}
+
+@media (max-width: 680px) {
+  .fp-shell {
+    display: flex;
+    flex-direction: column;
+  }
+  .fp-sidebar {
+    height: auto;
+    position: relative;
+    padding: .75rem;
+    border-right: 0;
+    border-bottom: 1px solid var(--fp-border);
+  }
+  .fp-brand {
+    flex-direction: row;
+    margin: 0 0 .65rem;
+    gap: .5rem;
+  }
+  .fp-brand img {
+    width: 28px;
+    height: 25px;
+  }
+  .fp-brand > span {
+    font-size: 1.4rem;
+  }
+  .fp-nav {
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: .25rem;
+  }
+  .fp-nav-item {
+    min-height: 48px;
+    font-size: .72rem;
+  }
+  .fp-metric-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mantener el menú accesible también en pantallas de poca altura. */
+
+@media (min-width:681px) and (max-height:600px) {
+  .fp-sidebar {
+    padding-top: .7rem;
+    padding-bottom: .7rem;
+  }
+  .fp-brand {
+    margin-bottom: 1rem;
+  }
+  .fp-sidebar-note {
+    margin-top: 1rem;
+  }
+}
+
+@media(max-width:680px) {
+  .fp-sidebar {
+    overflow: hidden;
+  }
+  .fp-nav-item {
+    min-width: 0;
+  }
+  .fp-nav-item span {
+    overflow-wrap: anywhere;
+  }
+  .fp-brand {
+    min-height: 44px;
+  }
+  .fp-main {
+    padding: clamp(.75rem,3vw,1.25rem);
+  }
+}

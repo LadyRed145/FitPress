@@ -1,0 +1,45 @@
+.cards--catalog {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr));
+}
+
+.fp-workout-card {
+  padding: 0;
+  gap: 0;
+}
+
+/* Las fotografías son cuadradas. Conservar la composición completa del ejercicio. */
+
+.fp-workout-card-media,
+.fp-plan-card-media,
+.fp-detail-media {
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--fp-bg);
+}
+
+.fp-workout-card-media {
+  border-bottom: 1px solid #ffffff10;
+}
+
+.fp-workout-card-media img,
+.fp-plan-card-media img,
+.fp-detail-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.fp-workout-card-media img {
+  transition: filter 400ms var(--fp-ease);
+}
+
+.fp-workout-card:hover .fp-workout-card-media img {
+  filter: saturate(1.08);
+}
+
+.fp-workout-card-copy {
+  display: grid;
+  gap: .6rem;
+  padding: 1.1rem 1.1rem 1.2rem;
+}

@@ -1,0 +1,10 @@
+.fp-plan-card {
+  padding: 0;
+  gap: 0;
+}
+
+.fp-plan-card-copy {
+  display: grid;
+  gap: .7rem;
+  padding: 1rem 1rem 1.2rem;
+}

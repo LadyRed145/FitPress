@@ -1,0 +1,22 @@
+/* Orden de cascada: tokens, base, layout, componentes, efectos, vistas y ajustes. */
+@import './styles/tokens.css';
+@import './styles/base.css';
+@import './styles/layout.css';
+@import './styles/components/buttons.css';
+@import './styles/components/cards.css';
+@import './styles/components/hero.css';
+@import './styles/components/chips.css';
+@import './styles/components/workout-cards.css';
+@import './styles/components/detail.css';
+@import './styles/components/plan-cards.css';
+@import './styles/responsive/components.css';
+@import './styles/effects.css';
+@import './styles/views/dashboard.css';
+@import './styles/views/catalog.css';
+@import './styles/views/detail.css';
+@import './styles/views/planner.css';
+@import './styles/views/progress.css';
+@import './styles/responsive/views.css';
+@import './styles/components/date-picker.css';
+@import './styles/views/nutrition.css';
+@import './styles/responsive/tablet.css';
