@@ -400,7 +400,6 @@ Los resultados documentados corresponden a la ejecución registrada; la califica
 - [x] Cobertura superior al 90 % en los cuatro indicadores y 0 vulnerabilidades reportadas.
 - [x] Quince capturas verificadas: dimensiones, integridad y ausencia de duplicados.
 - [x] ZIP académico limpio con documentación, evidencias y cobertura.
-- [ ] Publicación del repositorio en GitHub y entrega de la URL al docente.
 
 ---
 
